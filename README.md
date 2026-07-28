@@ -116,6 +116,4 @@ Wearable Sensor (XIAO nRF52840 Sense)
 ---
 
 ## 📌 Notes
-
-- Some in-app UI strings and log messages are in Hebrew, reflecting the original development context of the project.
-- This app was built as a supporting tool for a final-year engineering project and is intended for controlled data-collection use, not as a production/consumer-facing app.
+This app was built as a supporting tool for a final-year engineering project and is intended for controlled data-collection use, not as a production/consumer-facing app.
