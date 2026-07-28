@@ -1,6 +1,6 @@
 # SafeWalk – TinyML Data Collector 📲
 
-A lightweight Android companion app that connects to a wearable sensor device over Bluetooth Low Energy (BLE) and records motion data for the **SafeWalk** project — a TinyML-based system for detecting walking, resting, falls, and assault events from wearable sensor data.
+A Android companion app that connects to a wearable sensor device over Bluetooth Low Energy (BLE) and records motion data for the **SafeWalk** project — a TinyML-based system for detecting walking, resting, falls, and assault events from wearable sensor data.
 
 This app is **not** the SafeWalk detection system itself. It's a supporting data-collection tool used to gather and label the raw sensor datasets that the SafeWalk ML models are trained on.
 
